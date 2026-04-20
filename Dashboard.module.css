@@ -1,0 +1,191 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+/* ── Page wrapper ──────────────────────────────────── */
+.page {
+  max-width: 1280px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 1.5rem 1.25rem 3rem;
+}
+._card_1hpyg_8 {
+    background: #f7f2ff;
+    border-radius: 8px;
+    padding: 30px;
+}
+/* ── Page header ───────────────────────────────────── */
+.pageHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 1.25rem;
+}
+.dashboard__grid {
+  display: grid;
+  gap: 20px;
+}
+
+.pageTitle {
+  font-size: 20px;
+  font-weight: 600;
+  color: #111;
+}
+
+.pageSub {
+  font-size: 13px;
+  color: #888;
+  margin-top: 3px;
+}
+
+.refreshBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 15px;
+  border: 0.5px solid rgba(0, 0, 0, 0.18);
+  border-radius: 8px;
+  background: #fff;
+  font-size: 13px;
+  color: #333;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.refreshBtn:hover {
+  background: #f0f0ee;
+  border-color: rgba(0, 0, 0, 0.28);
+}
+
+.refreshBtn:active {
+  transform: scale(0.97);
+}
+
+/* ── Toolbar ───────────────────────────────────────── */
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 1.25rem;
+}
+
+.resultCount {
+  font-size: 12px;
+  color: #888;
+  white-space: nowrap;
+  padding: 0 4px;
+}
+
+/* ── Card grid ─────────────────────────────────────── */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 12px;
+}
+
+/* ── Loading spinner ───────────────────────────────── */
+.spinnerWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 5rem 0;
+  gap: 14px;
+}
+
+.spinner {
+  width: 34px;
+  height: 34px;
+  border: 2.5px solid #e0e0de;
+  border-top-color: #378ADD;
+  border-radius: 50%;
+  animation: spin 0.65s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.loadingText {
+  font-size: 13px;
+  color: #aaa;
+}
+
+/* ── Error box ─────────────────────────────────────── */
+.errorBox {
+  background: #FCEBEB;
+  border: 0.5px solid #F7C1C1;
+  color: #791F1F;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.retryBtn {
+  margin-left: auto;
+  padding: 5px 14px;
+  border: 1px solid #f09595;
+  border-radius: 6px;
+  background: transparent;
+  color: #791F1F;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.retryBtn:hover {
+  background: #F7C1C1;
+}
+
+/* ── Empty state ───────────────────────────────────── */
+.emptyState {
+  text-align: center;
+  padding: 5rem 1rem;
+}
+
+.emptyIcon {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 12px;
+  opacity: 0.3;
+  transform: scale(2);
+}
+
+.emptyTitle {
+  font-size: 15px;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 4px;
+}
+
+.emptySub {
+  font-size: 13px;
+  color: #aaa;
+}
+
+/* ── Responsive ────────────────────────────────────── */
+@media (max-width: 520px) {
+  .page {
+    padding: 1rem 0.875rem 3rem;
+  }
+
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .pageHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

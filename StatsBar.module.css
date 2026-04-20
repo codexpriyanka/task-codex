@@ -1,0 +1,40 @@
+.row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin-bottom: 1.25rem;
+}
+
+.card {
+  background: #dcedff;
+    border-radius: 8px;
+    padding: 1rem 1.1rem;
+}
+
+.icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.blue   { background: #E6F1FB; color: #185FA5; }
+.green  { background: #EAF3DE; color: #3B6D11; }
+.purple { background: #EEEDFE; color: #534AB7; }
+.amber  { background: #FAEEDA; color: #854F0B; }
+
+.value {
+  font-size: 24px;
+  font-weight: 600;
+  color: #111;
+  line-height: 1.1;
+}
+
+.label {
+  font-size: 12px;
+  color: #777;
+  margin-top: 3px;
+}
